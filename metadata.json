@@ -1,0 +1,5 @@
+{
+  "name": "B2B Distribution Admin Dashboard",
+  "description": "An admin dashboard for a B2B distribution company to manage inventory, orders, and deliveries for retail shops. It includes features for product management, order tracking, warehouse inventory, user management, and reporting.",
+  "requestFramePermissions": []
+}
